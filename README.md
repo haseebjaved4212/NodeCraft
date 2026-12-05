@@ -1,6 +1,6 @@
 ![NodeCraft — Visual AI Agent Builder](./Docs/banner.jpg)
 
-# NodeCraft — Visual AI Agent Builder
+# NodeCraft - Visual AI Agent Builder
 
 A full-stack visual AI agent builder built with **Next.js 16**, **LangGraph**, **OpenAI**, **React Flow**, **Prisma 7**, and **Better Auth**. Design node-based agent workflows, equip agents with built-in, GitHub, or custom HTTP tools, toggle conversation memory, and test everything live in a streaming chat playground.
 
@@ -8,18 +8,22 @@ A full-stack visual AI agent builder built with **Next.js 16**, **LangGraph**, *
 
 ## Table of Contents
 
-- [Documentation (`Docs/`)](#documentation-docs)
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
-- [How Execution Works](#how-execution-works)
-- [Built-in Tools & Templates](#built-in-tools--templates)
-- [Prerequisites](#prerequisites)
-- [Getting Started](#getting-started)
-- [Environment Variables](#environment-variables)
-- [Available Scripts](#available-scripts)
-- [Database Schema](#database-schema)
-- [Routes & API Endpoints](#routes--api-endpoints)
+- [NodeCraft - Visual AI Agent Builder](#nodecraft---visual-ai-agent-builder)
+  - [Table of Contents](#table-of-contents)
+  - [Documentation (`Docs/`)](#documentation-docs)
+  - [Features](#features)
+  - [Tech Stack](#tech-stack)
+  - [Project Structure](#project-structure)
+  - [How Execution Works](#how-execution-works)
+  - [Built-in Tools \& Templates](#built-in-tools--templates)
+    - [Tools Catalog](#tools-catalog)
+    - [Starter Templates](#starter-templates)
+  - [Prerequisites](#prerequisites)
+  - [Getting Started](#getting-started)
+  - [Environment Variables](#environment-variables)
+  - [Available Scripts](#available-scripts)
+  - [Database Schema](#database-schema)
+  - [Routes \& API Endpoints](#routes--api-endpoints)
 
 ---
 
