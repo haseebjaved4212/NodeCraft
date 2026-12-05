@@ -1,4 +1,6 @@
-# Agent Builder
+![NodeCraft — Visual AI Agent Builder](./Docs/banner.jpg)
+
+# NodeCraft — Visual AI Agent Builder
 
 A full-stack visual AI agent builder built with **Next.js 16**, **LangGraph**, **OpenAI**, **React Flow**, **Prisma 7**, and **Better Auth**. Design node-based agent workflows, equip agents with built-in, GitHub, or custom HTTP tools, toggle conversation memory, and test everything live in a streaming chat playground.
 
@@ -6,6 +8,7 @@ A full-stack visual AI agent builder built with **Next.js 16**, **LangGraph**, *
 
 ## Table of Contents
 
+- [Documentation (`Docs/`)](#documentation-docs)
 - [Features](#features)
 - [Tech Stack](#tech-stack)
 - [Project Structure](#project-structure)
@@ -17,6 +20,20 @@ A full-stack visual AI agent builder built with **Next.js 16**, **LangGraph**, *
 - [Available Scripts](#available-scripts)
 - [Database Schema](#database-schema)
 - [Routes & API Endpoints](#routes--api-endpoints)
+
+---
+
+## Documentation (`Docs/`)
+
+Detailed, topic-based documentation lives inside the [`Docs/`](./Docs/README.md) folder:
+
+| Document | Topic | Description |
+| :--- | :--- | :--- |
+| [Docs/README.md](./Docs/README.md) | **Documentation Hub** | Overview and index of the NodeCraft topic-based documentation pack. |
+| [01-HOW-IT-WORKS.md](./Docs/01-HOW-IT-WORKS.md) | **How NodeCraft Actually Works** | End-to-end architecture, auth flow, visual canvas editing, LangGraph compilation, and live SSE streaming execution. |
+| [02-FILE-CONNECTIONS-AND-DEPENDENCIES.md](./Docs/02-FILE-CONNECTIONS-AND-DEPENDENCIES.md) | **File Connection Map** | File-by-file dependency chains across `app/`, `modules/`, `components/`, `lib/`, and `prisma/` and why each connection exists. |
+| [03-TOOLS-AND-RUNTIME-ENGINE.md](./Docs/03-TOOLS-AND-RUNTIME-ENGINE.md) | **Tools, LangGraph Runtime & Database** | Built-in, GitHub, and custom HTTP tools, `WorkflowState` graph execution, V1-to-V2 schema migration, and Prisma models. |
+| [04-SETUP-AND-DEVELOPMENT.md](./Docs/04-SETUP-AND-DEVELOPMENT.md) | **Setup, Env Vars & Scripts** | Local prerequisites, installation steps, `.env.example` variables, `package.json` scripts, and root config files. |
 
 ---
 
@@ -54,6 +71,7 @@ A full-stack visual AI agent builder built with **Next.js 16**, **LangGraph**, *
 
 ```text
 agent-builder-yt/
+├── Docs/                                   # Topic-based documentation guides & banner
 ├── app/
 │   ├── (auth)/
 │   │   ├── layout.tsx                      # Auth layout
