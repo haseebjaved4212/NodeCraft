@@ -1,6 +1,6 @@
 # NodeCraft — Topic-Based Documentation Pack
 
-This documentation pack breaks down the **[NodeCraft](https://github.com/haseebjaved4212/NodeCraft)** repository (`agent-builder-yt`) into focused, topic-based READMEs so you can quickly understand how the application works end to end, how every file connects to the rest of the codebase, how the LangGraph runtime and tools work, and how to run the project locally.
+This documentation pack breaks down the **[NodeCraft](https://github.com/haseebjaved4212/NodeCraft)** repository into focused, topic-based READMEs so you can quickly understand how the application works end to end, how every file connects to the rest of the codebase, how the LangGraph runtime and tools work, and how to run the project locally.
 
 ## Included Guides
 
